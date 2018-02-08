@@ -1,7 +1,7 @@
 [Home](https://github.com/Meeshbhoombah/cs/wiki)
 
-[Usage]
+[Usage]()
 
-[Installation]
+[Installation]()
 
-[References]
+[References]()
