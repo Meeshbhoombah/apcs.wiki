@@ -1,4 +1,3 @@
-# Resources
 A collection of wikis, articles, websites, and books that I used to create the articles for `cs`. 
 
 ## General
