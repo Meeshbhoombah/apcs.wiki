@@ -1,4 +1,4 @@
-This is a cleaned version of the resources found on in the original repository. You **DO NOT** need to know this for the test. In fact, I would ignore this completly until after the test.
+This is a cleaned version of the resources found in the original repository. You **DO NOT** need to know this for the test. In fact, I would ignore this completly until after the test.
 
 # Table of Contents
 - [Interview Process & General Interview Prep](#interview-process--general-interview-prep)
